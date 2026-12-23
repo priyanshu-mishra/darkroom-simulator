@@ -1,0 +1,26 @@
+{
+  "name": "darkroom-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Take a photo, then develop it by hand under a red light.",
+  "author": "Priyanshu Mishra",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vite build --ssr src/room/check.mts --outDir .check --logLevel warn && node .check/check.js"
+  },
+  "dependencies": {
+    "react": "~19.3.1",
+    "react-dom": "~19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5",
+    "typescript": "^5.9",
+    "vite": "^7"
+  }
+}
