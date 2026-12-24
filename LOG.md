@@ -12,6 +12,13 @@ Copy this for a new entry:
     Next: anything left open.
 
 
+## 24 December 2026: smaller phone header
+
+What: the title no longer sits on top of the links on a phone (`darkroom.css`).
+Why: it overlapped them.
+Checked: `npm test` and `npm run build`.
+Next: nothing planned.
+
 ## 24 December 2026: live on GitHub Pages
 
 What: a public site at https://priyanshu-mishra.github.io/darkroom-simulator/, a workflow that runs the checks before every publish, a share image, a small header, `AGENTS.md` and this log. Files are now fetched relative to the page, so it works under `/darkroom-simulator/`.
