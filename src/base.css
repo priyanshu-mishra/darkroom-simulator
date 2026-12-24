@@ -4,5 +4,8 @@
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
 button, input, select, textarea { font: inherit; } h1, h2, h3 { margin: 0; font-weight: 400; } a { color: inherit; }
 :focus-visible { outline: 2px solid var(--room-acc); outline-offset: 3px; }
+.room-nav { position: fixed; z-index: 40; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: baseline; padding: 14px clamp(16px, 2.4vw, 32px); font: 400 15px/1.4 var(--room-font, var(--sans)); pointer-events: none; }
+.room-nav a { pointer-events: auto; color: var(--nav-ink, var(--ink)); text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent; }
+.room-nav a:hover, .room-nav a:focus-visible { border-color: currentColor; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .side-quest { min-height: 100dvh; background: var(--paper); color: var(--ink); position: relative; }

@@ -2,6 +2,8 @@
 
 Take a photo of a small night scene, then develop it by hand under a red light: expose the paper, hold back the bright parts, rock the tray and pull the sheet when it looks right.
 
+**[Open it in your browser](https://priyanshu-mishra.github.io/darkroom-simulator/)**
+
 ![Darkroom](docs/screenshot.jpg)
 
 ## How to use it
@@ -25,7 +27,9 @@ npm run dev
 
 ## Where things are
 
-Everything specific to it is in `src/room`. The page around it (`src/main.tsx`, `src/base.css`) is a thin frame.
+Everything specific to it is in `src/room`. The page around it (`src/main.tsx`, `src/base.css`) is a thin frame. [AGENTS.md](AGENTS.md) maps the files and gives the rules for changing them, and [LOG.md](LOG.md) records what changed and when.
+
+Every push to `main` runs the checks, builds the site and publishes it to GitHub Pages.
 
 ## Credits
 
